@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ocaso · Duelo elemental</title>
+<link rel="stylesheet" href="style.css">
+<header><strong><i>◈</i> OCASO</strong><nav><button id="multi">Jugar en dúo</button><button id="help">Reglas</button><button id="reset" aria-label="Reiniciar">↻</button></nav></header>
+<main>
+<div class="score"><section><span id="me">Tú</span><div id="mine"></div></section><div class="round" id="round"></div><section><span id="them">Kaia · CPU</span><div id="cpu"></div></section></div>
+<div class="won"><div id="myWins" aria-label="Tus cartas ganadas"></div><small>Ganadas</small><div id="theirWins" aria-label="Cartas ganadas por el rival"></div></div>
+<div class="arena"><div id="left"></div><b>VS</b><div id="right"></div></div>
+<div aria-live="polite"><h1 id="message"></h1><div id="bonus"></div></div>
+<div id="hand"></div>
+<button id="next" hidden></button>
+</main>
+<footer>para mi amor Melanny , te amo<br><em>Diego</em></footer>
+<dialog><h2>Duelo elemental</h2><p>Gana quien llegue primero a 5 puntos. En dúo, las cartas se revelan cuando ambos juegan. En solitario, Kaia elige su carta antes de que juegues.</p>
+<p>🔥 Fuego vence a Nieve<br>❄️ Nieve vence a Agua<br>💧 Agua vence a Fuego</p>
+<p>Si coinciden los elementos, gana el número mayor. Con cartas idénticas nadie puntúa.</p><p>Cada victoria vale 1 punto, o 2 si ganas con el elemento destacado. Solo se repone la carta jugada.</p><form method="dialog"><button>Entendido</button></form></dialog>
+<dialog id="lobby">
+<button id="close" aria-label="Cerrar">×</button>
+<h2>Duelo privado</h2>
+<div id="entry">
+<label>Tu nombre<input id="nickname" maxlength="12" placeholder="Nombre"></label>
+<select id="avatar" aria-label="Avatar"><option>🦊</option><option>🐼</option><option>🐯</option><option>🐰</option><option>🐉</option><option>🌸</option></select>
+<p><button id="create">Crear sala</button></p>
+<label>Código de invitación<input id="code" maxlength="8" placeholder="8 caracteres"></label>
+<button id="join">Entrar</button>
+</div>
+<div id="waiting" hidden>Comparte este código<br><strong id="pin"></strong><p><button id="copy">Copiar enlace</button></p>Esperando al otro jugador…</div>
+<p id="notice" role="status"></p>
+</dialog>
+<script src="game.js"></script>
+<script src="online.js"></script>
+</html>
+
